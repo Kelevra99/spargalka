@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Блоки</title>
+  </head>
+  <body>
+    <h1>Блоки</h1>
+    <p style="border: 2px solid blue">
+      Вот в чем разница. Есть 2 вида тегов. Блочные и линейные. Блочные, это
+      когда после них контент отображается снизу. А линейные отображаются сбоку.
+      Например, тег <b>P</b>, в котором мы сейчас пишем этот текст, он блочный.
+      Потому что, Ниже я сейчас добавлю новый тег, и он будет с новой строки
+    </p>
+    <p style="border: 2px solid blue">
+      Как видим, этот новый блок встает с новой строки. А вот линейные, это
+      что-то типа ссылок. Например:
+    </p>
+    <p style="border: 2px solid blue">
+      <a href="#" style="border: 2px solid red">Ссылка 1</a>
+      <a href="#" style="border: 2px solid red">Ссылка 2</a>
+      Как видим, внутри синего блока P у нас линейные блоки со ссылками
+    </p>
+    <p style="border: 2px solid blue">
+      Так же к линейным тегам относятся выделения жирным и курсивом. Они
+      встраиваются внутри текста, и не нарушают блочность. К примеру:<br />
+
+      ipsum dolor sit amet
+      <strong style="border: 2px solid red"
+        >consectetur adipisicing elit. Neque, velit?</strong
+      >
+      <br />
+      или
+      <br />
+      Lorem ipsum dolor
+      <em style="border: 2px solid red"
+        >sit amet consectetur adipisicing elit. Assumenda, iure.</em
+      >
+    </p>
+
+    <p>
+      Есть еще Span и Div. Span это линейный, его можно встроить прям в текст.
+      Например, встроили этот текст в span. Lorem ipsum
+      <span style="border: 2px solid green"
+        >dolor sit amet consectetur adipisicing</span
+      >
+      elit. Dolorem, numquam?
+    </p>
+    <p>
+      И есть еще DIV. С ним я вроде уже работал, он создает невидимый блок на
+      всю страницу. Например, Напишем сейчас так же текст и встроим часть в DIV.
+    То есть тут мы пишем какой то текст, потом оборачиваем в ДИВ <div style="border: 2px solid green">Вот этот текст у нас обернут в ДИВ</div> и тут пошло проджолжение текста
+    </p>
+    <p><a href="index.html">На главную</a></p>
+  </body>
+</html>

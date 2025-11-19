@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Семантика</title>
+  </head>
+  <body>
+    <style>
+      .main {
+        background-color: gray;
+        padding: 1px;
+        margin-bottom: 8px;
+      }
+      #block1 {
+        border: 4px solid rgb(255, 0, 0);
+      }
+
+      #block2 {
+        border: 4px solid rgb(53, 4, 189);
+      }
+
+      .redColor {
+        color: red;
+      }
+      .container {
+        display: flex;
+      }
+      aside {
+        width: 25%;
+        background-color: #474242;
+        padding: 10px;
+      }
+      main {
+        flex: 1;
+        background-color: #c2baba;
+        padding: 10px;
+      }
+    </style>
+    <header>
+      <h1>Семантика</h1>
+
+      <p>
+        Чтобы поисковики нормально могли различать что за блоки, блоки DIV нужно
+        называть по разному. При этом, это все тот же блок DIV. Бывают следующие
+        блоки DIV:
+      </p>
+      <ul>
+        <li>Header - это верхушка сайта</li>
+        <li>Nav - это навигационная панель</li>
+        <li>
+          article - это для повторяющихся DIV которые где-то в середине
+          страницы. Я думаю, что можно использовать их для блока с отзывами на
+          сайте. Их можно сгруппировать в тег <b>Section</b>
+        </li>
+        <li>
+          footer - это для нижней части сайта. Я так понимаю, это там где
+          указано нижнее меню, информация о магазине, контакты и т.п.
+        </li>
+        <li>
+          aside - это для боковых меню. Например, там где категории отображать,
+          или фильтра
+        </li>
+      </ul>
+    </header>
+
+    <!--Обхединяем несколько DIV в секции. DIV указываем как article-->
+    <section class="container">
+      <aside>
+        <h2>Боковое меню aside</h2>
+        <div>
+          <label for="dateInput">Дата</label>
+          <!--Вывод календаря и поля с датой
+        Скриптом добавил отображение сегодняшней даты-->
+          <input type="date" id="dateInput" />
+          <script>
+            document.getElementById("dateInput").valueAsDate = new Date();
+          </script>
+        </div>
+      </aside>
+      <main>
+        <article id="block1" class="main">
+          <p>
+            Вот этот текст у нас в одном диве, с уникальным id, но общим классом
+            в блоком ниже
+          </p>
+        </article>
+        <article id="block2" class="main">
+          <p>
+            Вот этот текст с другим ID но тот же класс. И добавим для класса
+            одинаковые заливки фона, а для id разные обводки
+          </p>
+        </article>
+      </main>
+    </section>
+    <p>
+      Так же мы можем добавлять классы для каких то линейных тегов, например
+      span, чтобы <span class="redColor">применять стили</span> для
+      внутритекстовых строк
+    </p>
+    <footer>
+      <p><a href="index.html">На главную</a></p>
+    </footer>
+  </body>
+</html>

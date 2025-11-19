@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <h1>Формы</h1>
+    <p>Все формы начинаются с тега form</p>
+
+    <form>
+      <div>
+        <label for="textInput">Текст</label>
+        <input type="text" id="textInput" value="Атрибут readonly" readonly />
+      </div>
+      <br />
+      <div>
+        <label for="emailInput">Email</label>
+        <!--Для ввода почты нужно использовать type "email"-->
+        <input type="email" id="emailInput" placeholder="Введите e-mail" />
+      </div>
+      <br />
+      <div>
+        <label for="passwordInput">Пароль</label>
+        <!--Для пароля нужно использовать type "password и
+         его не будет видно"-->
+        <input type="password" id="passwordInput" />
+      </div>
+      <br />
+      <div>
+        <label for="numberInput">Число</label>
+        <!--Для ввода чисел. Будет скрол для поднятия количества.
+         Можно использовать в корзине. Не получится ввести текст"-->
+        <input type="number" id="numberInput" min="0" />
+      </div>
+
+      <br />
+      <!--Для поискового запроса. Появится крестик в конце для очиски"-->
+      <label for="finderInput">Поисковая строка</label>
+      <input
+        type="search"
+        name="search"
+        id="finderInput"
+        placeholder="Введите запрос"
+      />
+      <br />
+
+      <br />
+      <div>
+        <label for="rangeInput">Ползунок</label>
+        <!--Ползунок. Устанавливаем мин и мак, и потом step, то есть шаги
+        за сколько этот мин и макс переключится -->
+        <input type="range" id="rangeInput" min="0" max="10" step="1" />
+      </div>
+
+      <br />
+      <div>
+        <label for="dateInput">Дата</label>
+        <!--Вывод календаря и поля с датой
+        Скриптом добавил отображение сегодняшней даты-->
+        <input type="date" id="dateInput" />
+        <script>
+          document.getElementById("dateInput").valueAsDate = new Date();
+        </script>
+      </div>
+
+      <br />
+      <div>
+        <label for="colorInput">Цвета</label>
+        <!--выбор цвета. Пригодится для изменения текста-->
+        <input type="color" id="colorInput" />
+      </div>
+      <br />
+      <hr />
+      <br />
+
+      <!--Многострочный ввод текста. Пригодится для создания описания товара-->
+      <div>
+        <label for="messageInput">Сообщение</label>
+        <br />
+        <textarea
+          name="message"
+          id="messageInput"
+          cols="40"
+          rows="10"
+        ></textarea>
+        <br />
+        <!--Загрузка имени какого то выбранного файла-->
+        <input type="file" accept="image/*, text/*" name="file" />
+      </div>
+      <br />
+      <hr />
+      <br />
+      <!--Это comboBox. В Value прописывает идентификатор выбранного,
+       для работы внутри. То есть, мы смотрим не на то что выбранно 
+       из отображаемого, а то какое имя у этой строки скажем так-->
+      <div>
+        <label for="selectInput">Ваш пол</label>
+        <select id="selectInput">
+          <option value="male">Мужской</option>
+          <option value="female">Женский</option>
+          <option value="other">Неопределенный</option>
+        </select>
+      </div>
+      <br />
+      <div>
+        <label>Количество работ (Radio-Box) Одиночный выбор</label>
+        <!--Чтобы работало переключение и выбор только одного
+        Нужно чтобы у всех был одинаковый Name. Тогда он их группирует,
+        и дает выбрать только один элемент из списка-->
+        <input type="radio" name="work" />1 <input type="radio" name="work" />2
+        <input type="radio" name="work" />5
+        <input type="radio" name="work" />10+
+      </div>
+      <br />
+      <div>
+        <label>Количество работ (CheckBox) Множественный выбор</label>
+        <!--Не знаю для чего, но лучше тоже группировать по name-->
+        <input type="CheckBox" name="food" />Картошка
+        <input type="CheckBox" name="food" />Ребрышки
+        <input type="CheckBox" name="food" />Торт медовик с черносливом
+        <input type="CheckBox" name="food" />Курочка в духовочке
+      </div>
+      <br />
+      <hr />
+
+      <br />
+      <!--Не смотря на то, что пишем input, создается кнопка.
+      И как я понял, она собирает все внесенные данные в себя-->
+      <input type="submit" value="Отправить форму" /> через input
+      <hr />
+      <!--Второй вариант, понятный, через button-->
+      <button type="subit">Отправить форму</button> через button
+    </form>
+
+    <p><a href="index.html">На главную</a></p>
+  </body>
+</html>
